@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Visitor Management System</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+    <div class="logo">Welcome to VisitorMS !</div>
+    <ul>
+        <li><a class="active">Home</a></li>
+        <li><a id="openFormBtn">Add Visitor</a></li>
+        <li><a id="viewVisitorsBtn">View Visitors</a></li>
+        <li><a id="loginBtn">Login</a></li>
+        <li><a id="signupBtn">Signup</a></li>
+        <li><a id="logoutBtn">Logout</a></li>
+    </ul>
+</nav>
+
+<!-- HERO -->
+<header class="hero">
+    <h1>Visitor Management System</h1>
+    <p>Track visitors entering your building, office, society, or school.</p>
+    <button id="openFormBtn2">+ Add Visitor</button>
+</header>
+
+<!-- SEARCH -->
+<div class="search-box">
+    <input id="searchInput" placeholder="Search visitor by name / phone / purpose / address">
+    <button id="searchBtn">Search</button>
+    <button id="clearSearch" class="clear-btn">Clear</button>
+</div>
+
+<!-- ADD VISITOR -->
+<div class="form-container" id="visitorForm">
+    <div class="form-box">
+        <h2>Add Visitor</h2>
+        <input id="name" placeholder="Visitor Name">
+        <input id="phone" placeholder="Phone Number">
+        <input id="purpose" placeholder="Purpose">
+        <input id="address" placeholder="Address">
+        <button id="saveVisitor">Save</button>
+        <button class="close-btn" id="closeForm">Close</button>
+    </div>
+</div>
+
+<!-- LOGIN -->
+<div class="auth-container" id="loginBox">
+    <div class="form-box">
+        <h2>Login</h2>
+        <input id="loginEmail" placeholder="Email">
+        <input type="password" id="loginPass" placeholder="Password">
+        <button id="doLogin">Login</button>
+        <button class="close-btn" onclick="closeLogin()">Close</button>
+    </div>
+</div>
+
+<!-- SIGNUP -->
+<div class="auth-container" id="signupBox">
+    <div class="form-box">
+        <h2>Signup</h2>
+        <input id="signEmail" placeholder="Email">
+        <input type="password" id="signPass" placeholder="Password">
+        <button id="doSignup">Signup</button>
+        <button class="close-btn" onclick="closeSignup()">Close</button>
+    </div>
+</div>
+
+<!-- TABLE -->
+<section class="visitor-list">
+    <h2>All Visitors</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>Name</th><th>Phone</th><th>Purpose</th><th>Address</th><th>Time</th><th>Action</th>
+            </tr>
+        </thead>
+        <tbody id="visitorData"></tbody>
+    </table>
+</section>
+
+<!-- INFO SECTIONS -->
+<section id="about" class="info-section">
+    <h2>About</h2>
+    <p>This Visitor Management System helps in tracking visitors efficiently.</p>
+</section>
+
+<section id="privacy" class="info-section">
+    <h2>Privacy Policy</h2>
+    <p>Your data is stored locally in your browser only.</p>
+</section>
+
+<section id="terms" class="info-section">
+    <h2>Terms & Conditions</h2>
+    <p>By using this system you agree to local-storage usage.</p>
+</section>
+
+<section id="contact" class="info-section">
+    <h2>Contact</h2>
+    <p>Email: admin@visitorms.com</p>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <a onclick="goToSection('about')">About</a>
+    <a onclick="goToSection('privacy')">Privacy Policy</a>
+    <a onclick="goToSection('terms')">Terms</a>
+    <a onclick="goToSection('contact')">Contact</a>
+</footer>
+<script src="script.js"></script>
+
+
+</body>
+</html>
